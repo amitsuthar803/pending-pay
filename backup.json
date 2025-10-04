@@ -1,0 +1,842 @@
+{
+  "sections": {
+    "image_banner_bdKawR": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_QHaPPk": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "SHOP NEW ARRIVALS",
+            "button_link_1": "shopify://collections",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_QHaPPk"
+      ],
+      "custom_css": [
+        "#Banner-template--16921453592663__image_banner_bdKawR .banner__box {position: absolute; bottom: 0px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2025-05-23_at_16.11.48.jpg",
+        "image_2": "shopify://shop_images/saris-and-lenghas-minimal-9-top.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "sub_collection_custom_afweta": {
+      "type": "sub-collection-custom",
+      "blocks": {
+        "collection_teCdj3": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "travel-ready",
+            "collection_name": "Autumn",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_FNTzEe": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "festival",
+            "collection_name": "Festive",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_R9qn7N": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "everyday-wear",
+            "collection_name": "Wedding",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_nThrd7": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "summer",
+            "collection_name": "Work Wear",
+            "collection_subtitle": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_teCdj3",
+        "collection_FNTzEe",
+        "collection_R9qn7N",
+        "collection_nThrd7"
+      ],
+      "disabled": true,
+      "name": "Round Collection Slider1",
+      "settings": {
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "section_padding_horizontal": 0,
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "section_margin_horizontal": 0,
+        "section_padding_top_tablet": 0,
+        "section_padding_bottom_tablet": 0,
+        "section_padding_horizontal_tablet": 0,
+        "section_margin_top_tablet": 0,
+        "section_margin_bottom_tablet": 0,
+        "section_margin_horizontal_tablet": 0,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 0,
+        "section_padding_horizontal_mobile": 12,
+        "section_margin_top_mobile": 0,
+        "section_margin_bottom_mobile": 16,
+        "section_margin_horizontal_mobile": 12,
+        "container_padding_vertical": 10,
+        "container_padding_horizontal": 10,
+        "container_padding_vertical_tablet": 8,
+        "container_padding_horizontal_tablet": 8,
+        "container_padding_vertical_mobile": 0,
+        "container_padding_horizontal_mobile": 6,
+        "gap": 4,
+        "gap_tablet": 36,
+        "gap_mobile": 36,
+        "gap_title_circle": 8,
+        "gap_title_circle_tablet": 8,
+        "gap_title_circle_mobile": 8,
+        "gap_title_subtitle": 0,
+        "gap_title_subtitle_tablet": 0,
+        "gap_title_subtitle_mobile": 0,
+        "text_alignment": "center",
+        "text_max_width": 150,
+        "text_max_width_tablet": 120,
+        "text_max_width_mobile": 100,
+        "circle_diameter_desktop": 60,
+        "circle_radius_desktop": 50,
+        "circle_diameter_tablet": 60,
+        "circle_radius_tablet": 50,
+        "circle_diameter_mobile": 60,
+        "circle_radius_mobile": 50,
+        "border_color": "#e0e0e0",
+        "border_width": 1,
+        "hover_transform": "",
+        "hover_shadow": "",
+        "image_hover_scale": "1.05",
+        "title_color": "#1a1a1a",
+        "title_hover_color": "#007acc",
+        "title_font_size_desktop": 12,
+        "title_font_weight": "700",
+        "title_line_height": "1.3",
+        "title_text_transform": "none",
+        "title_letter_spacing": 0,
+        "title_font_size_tablet": 12,
+        "title_font_size_mobile": 12,
+        "subtitle_color": "#1a1a1a",
+        "subtitle_font_size_desktop": 13,
+        "subtitle_font_weight": "700",
+        "subtitle_line_height": "1.4",
+        "subtitle_text_transform": "uppercase",
+        "subtitle_letter_spacing": 0,
+        "subtitle_font_size_tablet": 12,
+        "subtitle_font_size_mobile": 12,
+        "section_color_scheme": ""
+      }
+    },
+    "sub_collection_custom_HPNfcY": {
+      "type": "sub-collection-custom",
+      "blocks": {
+        "collection_gX9jEF": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_nkYdhV": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "navratri",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_ehkjyW": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "festive",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_nnLngf": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "wedding",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_fMkHL3": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "bride",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_pMaMiH": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "traditional",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_TFLUU3": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "kurti",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_gX9jEF",
+        "collection_nkYdhV",
+        "collection_ehkjyW",
+        "collection_nnLngf",
+        "collection_fMkHL3",
+        "collection_pMaMiH",
+        "collection_TFLUU3"
+      ],
+      "name": "Round Collection Slider2",
+      "settings": {
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "section_padding_horizontal": 0,
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "section_margin_horizontal": 0,
+        "section_padding_top_tablet": 0,
+        "section_padding_bottom_tablet": 0,
+        "section_padding_horizontal_tablet": 0,
+        "section_margin_top_tablet": 0,
+        "section_margin_bottom_tablet": 0,
+        "section_margin_horizontal_tablet": 0,
+        "section_padding_top_mobile": 12,
+        "section_padding_bottom_mobile": 12,
+        "section_padding_horizontal_mobile": 12,
+        "section_margin_top_mobile": 0,
+        "section_margin_bottom_mobile": 0,
+        "section_margin_horizontal_mobile": 12,
+        "container_padding_vertical": 12,
+        "container_padding_horizontal": 0,
+        "container_padding_vertical_tablet": 6,
+        "container_padding_horizontal_tablet": 8,
+        "container_padding_vertical_mobile": 0,
+        "container_padding_horizontal_mobile": 6,
+        "gap": 4,
+        "gap_tablet": 36,
+        "gap_mobile": 36,
+        "gap_title_circle": 8,
+        "gap_title_circle_tablet": 8,
+        "gap_title_circle_mobile": 8,
+        "gap_title_subtitle": 0,
+        "gap_title_subtitle_tablet": 0,
+        "gap_title_subtitle_mobile": 0,
+        "text_alignment": "center",
+        "text_max_width": 150,
+        "text_max_width_tablet": 120,
+        "text_max_width_mobile": 100,
+        "circle_diameter_desktop": 60,
+        "circle_radius_desktop": 50,
+        "circle_diameter_tablet": 60,
+        "circle_radius_tablet": 50,
+        "circle_diameter_mobile": 60,
+        "circle_radius_mobile": 50,
+        "border_color": "#e0e0e0",
+        "border_width": 1,
+        "hover_transform": "",
+        "hover_shadow": "",
+        "image_hover_scale": "1.05",
+        "title_color": "#1a1a1a",
+        "title_hover_color": "#007acc",
+        "title_font_size_desktop": 12,
+        "title_font_weight": "700",
+        "title_line_height": "1.3",
+        "title_text_transform": "none",
+        "title_letter_spacing": 0,
+        "title_font_size_tablet": 12,
+        "title_font_size_mobile": 12,
+        "subtitle_color": "#1a1a1a",
+        "subtitle_font_size_desktop": 13,
+        "subtitle_font_weight": "700",
+        "subtitle_line_height": "1.4",
+        "subtitle_text_transform": "uppercase",
+        "subtitle_letter_spacing": 0,
+        "subtitle_font_size_tablet": 12,
+        "subtitle_font_size_mobile": 12,
+        "section_color_scheme": ""
+      }
+    },
+    "custom_rotating_text_section_x3pUe4": {
+      "type": "custom-rotating-text-section",
+      "blocks": {
+        "rotating_text_8idNge": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        },
+        "rotating_text_cejiQU": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        },
+        "rotating_text_RbHA8K": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        }
+      },
+      "block_order": [
+        "rotating_text_8idNge",
+        "rotating_text_cejiQU",
+        "rotating_text_RbHA8K"
+      ],
+      "name": "Rotating Text Section",
+      "settings": {
+        "bg_color": "#0d3d2e",
+        "section_height": 30,
+        "section_height_mobile": 30,
+        "text_size_desktop": 18,
+        "text_color": "#ffffff",
+        "font_weight": "400",
+        "line_height": 1.2,
+        "letter_spacing": 0,
+        "word_spacing": 0,
+        "text_size_mobile": 12,
+        "text_size_tablet": 17,
+        "text_gap": 50,
+        "text_gap_tablet": 40,
+        "text_gap_mobile": 30,
+        "rotation_speed": 15,
+        "rotation_speed_mobile": 15,
+        "rotation_direction": "left",
+        "pause_on_hover": true,
+        "text_shadow": false,
+        "text_shadow_x": 1,
+        "text_shadow_y": 1,
+        "text_shadow_blur": 2,
+        "text_shadow_color": "#0000004d",
+        "gradient_text": false,
+        "gradient_color_1": "#ff6b6b",
+        "gradient_color_2": "#4ecdc4",
+        "padding_top": 15,
+        "padding_bottom": 15,
+        "padding_left": 20,
+        "padding_right": 20,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 10,
+        "padding_left_mobile": 0,
+        "padding_right_mobile": 0,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "card_discount_custom_TLNfyB": {
+      "type": "card-discount-custom",
+      "blocks": {
+        "product_WXMK3C": {
+          "type": "product",
+          "settings": {
+            "product": "aafreen-layered-luxe",
+            "discount_text": "Up to {{ block.settings.product.metafields.custom.special_off.value }}",
+            "show_product_title": false
+          }
+        },
+        "product_ea9HzF": {
+          "type": "product",
+          "settings": {
+            "product": "chamak-rangrez-whirl",
+            "discount_text": "Up to {{ block.settings.product.metafields.custom.special_off.value }}",
+            "show_product_title": false
+          }
+        },
+        "product_CnYeKY": {
+          "type": "product",
+          "settings": {
+            "product": "palki-phoolwala-set",
+            "discount_text": "Up to {{ block.settings.product.metafields.custom.special_off.value }}",
+            "show_product_title": false
+          }
+        },
+        "product_BmyiXA": {
+          "type": "product",
+          "settings": {
+            "product": "mayur-mahal-anarkali",
+            "discount_text": "Up to {{ block.settings.product.metafields.custom.special_off.value }}",
+            "show_product_title": false
+          }
+        }
+      },
+      "block_order": [
+        "product_WXMK3C",
+        "product_ea9HzF",
+        "product_CnYeKY",
+        "product_BmyiXA"
+      ],
+      "name": "Image Slider",
+      "settings": {
+        "section_title": "Wedding / Festive Collection",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "title_margin_bottom": "20px",
+        "wrapper_padding": "10px",
+        "card_width": "300px",
+        "card_height": "380px",
+        "card_gap": "20px",
+        "tablet_title_margin": "25px",
+        "tablet_wrapper_padding": "18px",
+        "tablet_card_width": "260px",
+        "tablet_card_height": "350px",
+        "tablet_card_gap": "18px",
+        "mobile_title_margin": "20px",
+        "mobile_wrapper_padding": "15px",
+        "mobile_card_width": "240px",
+        "mobile_card_height": "320px",
+        "mobile_card_gap": "15px",
+        "small_mobile_title_margin": "15px",
+        "small_mobile_wrapper_padding": "10px",
+        "small_mobile_card_width": "101px",
+        "small_mobile_card_height": "280px",
+        "small_mobile_card_gap": "12px",
+        "card_radius": "10px",
+        "discount_bg_color": "#06402b",
+        "discount_text_color": "#ffffff",
+        "discount_font_size": "14px",
+        "tablet_discount_font_size": "13px",
+        "mobile_discount_font_size": "12px",
+        "small_mobile_discount_font_size": "10px"
+      }
+    },
+    "video_carousel_mUHxJA": {
+      "type": "video-carousel",
+      "blocks": {
+        "testimonial_yrtzaj": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/video_02.mp4",
+            "video_link": "https://www.instagram.com/celvira_fashion/reel/DKSF5M9s5my/"
+          }
+        },
+        "testimonial_q4TdmN": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/video_05.mp4",
+            "video_link": "https://www.instagram.com/celvira_fashion/reel/DKUhB6UPi30/"
+          }
+        },
+        "testimonial_3AwbVq": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/video_05.mp4",
+            "video_link": "https://www.instagram.com/celvira_fashion/reel/DKUhB6UPi30/"
+          }
+        },
+        "testimonial_tNeq8f": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/video_06.mp4",
+            "video_link": "https://www.instagram.com/celvira_fashion/reel/DKUifm6P-Ej/"
+          }
+        },
+        "testimonial_wYhE8d": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/video_01.mp4",
+            "video_link": "https://www.instagram.com/celvira_fashion/reel/DKOkYxZMKw3/"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_yrtzaj",
+        "testimonial_q4TdmN",
+        "testimonial_3AwbVq",
+        "testimonial_tNeq8f",
+        "testimonial_wYhE8d"
+      ],
+      "name": "Videos slider",
+      "settings": {
+        "title": "<strong>Instagram</strong>",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "heading_tag": "h2",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "product_carousel_with_bg_qqtiPW": {
+      "type": "product-carousel-with-bg",
+      "blocks": {
+        "product_zdJaQ8": {
+          "type": "product",
+          "settings": {
+            "product": "chamak-rangrez-whirl",
+            "custom_title": "",
+            "custom_subtitle": ""
+          }
+        },
+        "product_Aaep9G": {
+          "type": "product",
+          "settings": {
+            "product": "chamak-rangrez-whirl",
+            "custom_title": "",
+            "custom_subtitle": ""
+          }
+        },
+        "product_VnLqLE": {
+          "type": "product",
+          "settings": {
+            "product": "chamak-rangrez-whirl",
+            "custom_title": "",
+            "custom_subtitle": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_zdJaQ8",
+        "product_Aaep9G",
+        "product_VnLqLE"
+      ],
+      "name": "Custom Product Carousel",
+      "settings": {
+        "bg_color": "#0d3d2e",
+        "border_radius": 10,
+        "alignment": "center",
+        "desktop_alignment": "flex-start",
+        "image_height": 300,
+        "image_fit": "cover",
+        "max_width": 900,
+        "min_card_width": 150,
+        "card_width": 200,
+        "card_gap": 12,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 24,
+        "padding_bottom": 24,
+        "padding_horizontal": 0,
+        "mobile_card_width": 180,
+        "mobile_padding_top": 20,
+        "mobile_padding_bottom": 20,
+        "mobile_padding_horizontal": 20,
+        "title_margin_top": 10,
+        "title_font_size": 18,
+        "title_font_color": "#ffffff",
+        "title_font_weight": "600",
+        "subtitle_margin_top": 3,
+        "subtitle_font_size": 14,
+        "subtitle_font_color": "#d0d0d0",
+        "subtitle_font_weight": "700"
+      }
+    },
+    "custom_text_with_image_RgVerr": {
+      "type": "custom-text-with-image",
+      "name": "Custom Hero Section",
+      "settings": {
+        "bg_color": "#ffffff",
+        "hero_image": "shopify://shop_images/final_logo_green_1_069fa57a-f4fe-4d26-9357-fb611d0545e8.png",
+        "image_width_desktop": 280,
+        "image_width_tablet": 350,
+        "image_width_mobile": 240,
+        "image_border_radius": 0,
+        "image_margin_bottom": 20,
+        "image_margin_bottom_mobile": 20,
+        "hero_text": "<p>At Celvira,<strong> every stitch tells a story</strong>. From dreamy bridal lehengas to graceful daily wear, we craft emotions into fabric. Inspired by heritage, designed for today’s woman — our creations celebrate you. With love, detail, and new designs every day, we bring your style <strong>dreams to life.</strong></p>",
+        "text_max_width": 700,
+        "text_size_desktop": 18,
+        "text_color": "#0d3d2e",
+        "line_height": 1.5,
+        "font_weight": "400",
+        "heading_size_desktop": 32,
+        "heading_color": "#0d3d2e",
+        "heading_font_weight": "700",
+        "heading_line_height": 1.2,
+        "heading_margin_bottom": 16,
+        "text_size_mobile": 12,
+        "heading_size_mobile": 24,
+        "heading_margin_bottom_mobile": 12,
+        "text_size_tablet": 17,
+        "heading_size_tablet": 28,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_left": 20,
+        "padding_right": 20,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 0,
+        "padding_left_mobile": 15,
+        "padding_right_mobile": 15,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_left": 0,
+        "margin_right": 0
+      }
+    },
+    "custom_rotating_text_section_Rra7WT": {
+      "type": "custom-rotating-text-section",
+      "blocks": {
+        "rotating_text_Mjrhem": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        },
+        "rotating_text_YtEkkg": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        },
+        "rotating_text_dWx3xn": {
+          "type": "rotating_text",
+          "settings": {
+            "text": "Styling With Celvira"
+          }
+        }
+      },
+      "block_order": [
+        "rotating_text_Mjrhem",
+        "rotating_text_YtEkkg",
+        "rotating_text_dWx3xn"
+      ],
+      "name": "Rotating Text Section",
+      "settings": {
+        "bg_color": "#0d3d2e",
+        "section_height": 30,
+        "section_height_mobile": 30,
+        "text_size_desktop": 18,
+        "text_color": "#ffffff",
+        "font_weight": "400",
+        "line_height": 1.2,
+        "letter_spacing": 0,
+        "word_spacing": 0,
+        "text_size_mobile": 12,
+        "text_size_tablet": 17,
+        "text_gap": 50,
+        "text_gap_tablet": 40,
+        "text_gap_mobile": 30,
+        "rotation_speed": 15,
+        "rotation_speed_mobile": 15,
+        "rotation_direction": "left",
+        "pause_on_hover": true,
+        "text_shadow": false,
+        "text_shadow_x": 1,
+        "text_shadow_y": 1,
+        "text_shadow_blur": 2,
+        "text_shadow_color": "#0000004d",
+        "gradient_text": false,
+        "gradient_color_1": "#ff6b6b",
+        "gradient_color_2": "#4ecdc4",
+        "padding_top": 15,
+        "padding_bottom": 15,
+        "padding_left": 20,
+        "padding_right": 20,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 10,
+        "padding_left_mobile": 0,
+        "padding_right_mobile": 0,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "sub_collection_custom_XGJJ8b": {
+      "type": "sub-collection-custom",
+      "blocks": {
+        "collection_xbf6Rd": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_dPbEWJ": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "navratri",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_DJWQmA": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "festive",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_YHNfpk": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "wedding",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_mbkNqH": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "bride",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_m7DHT3": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "traditional",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        },
+        "collection_UFg78r": {
+          "type": "collection",
+          "settings": {
+            "single_cat": "kurti",
+            "collection_name": "",
+            "collection_subtitle": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_xbf6Rd",
+        "collection_dPbEWJ",
+        "collection_DJWQmA",
+        "collection_YHNfpk",
+        "collection_mbkNqH",
+        "collection_m7DHT3",
+        "collection_UFg78r"
+      ],
+      "name": "Round Collection Slider2",
+      "settings": {
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "section_padding_horizontal": 0,
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "section_margin_horizontal": 0,
+        "section_padding_top_tablet": 0,
+        "section_padding_bottom_tablet": 0,
+        "section_padding_horizontal_tablet": 0,
+        "section_margin_top_tablet": 0,
+        "section_margin_bottom_tablet": 0,
+        "section_margin_horizontal_tablet": 0,
+        "section_padding_top_mobile": 12,
+        "section_padding_bottom_mobile": 0,
+        "section_padding_horizontal_mobile": 12,
+        "section_margin_top_mobile": 0,
+        "section_margin_bottom_mobile": 0,
+        "section_margin_horizontal_mobile": 12,
+        "container_padding_vertical": 12,
+        "container_padding_horizontal": 0,
+        "container_padding_vertical_tablet": 6,
+        "container_padding_horizontal_tablet": 8,
+        "container_padding_vertical_mobile": 0,
+        "container_padding_horizontal_mobile": 6,
+        "gap": 4,
+        "gap_tablet": 36,
+        "gap_mobile": 36,
+        "gap_title_circle": 8,
+        "gap_title_circle_tablet": 8,
+        "gap_title_circle_mobile": 8,
+        "gap_title_subtitle": 0,
+        "gap_title_subtitle_tablet": 0,
+        "gap_title_subtitle_mobile": 0,
+        "text_alignment": "center",
+        "text_max_width": 150,
+        "text_max_width_tablet": 120,
+        "text_max_width_mobile": 100,
+        "circle_diameter_desktop": 60,
+        "circle_radius_desktop": 50,
+        "circle_diameter_tablet": 60,
+        "circle_radius_tablet": 50,
+        "circle_diameter_mobile": 60,
+        "circle_radius_mobile": 50,
+        "border_color": "#e0e0e0",
+        "border_width": 1,
+        "hover_transform": "",
+        "hover_shadow": "",
+        "image_hover_scale": "1.05",
+        "title_color": "#1a1a1a",
+        "title_hover_color": "#007acc",
+        "title_font_size_desktop": 12,
+        "title_font_weight": "700",
+        "title_line_height": "1.3",
+        "title_text_transform": "none",
+        "title_letter_spacing": 0,
+        "title_font_size_tablet": 12,
+        "title_font_size_mobile": 12,
+        "subtitle_color": "#1a1a1a",
+        "subtitle_font_size_desktop": 13,
+        "subtitle_font_weight": "700",
+        "subtitle_line_height": "1.4",
+        "subtitle_text_transform": "uppercase",
+        "subtitle_letter_spacing": 0,
+        "subtitle_font_size_tablet": 12,
+        "subtitle_font_size_mobile": 12,
+        "section_color_scheme": ""
+      }
+    },
+    "blog_section_custom_CnMhJY": {
+      "type": "blog-section-custom",
+      "name": "Blog Article Carousel",
+      "settings": {
+        "blog_handle": "news",
+        "article_limit": 6,
+        "bg_color": "#ffffff",
+        "padding_lr": 16,
+        "card_gap": 20,
+        "card_radius": 10,
+        "image_height": 180,
+        "card_width_desktop": 250,
+        "card_width_mobile": 220,
+        "button_text": "Explore More",
+        "show_button": true,
+        "btn_bg": "#003f2f",
+        "btn_text_color": "#ffffff",
+        "btn_font_size": 16,
+        "btn_radius": 8,
+        "title_font_size": 13,
+        "title_color": "#1a1a1a",
+        "title_weight": "400"
+      }
+    }
+  },
+  "order": [
+    "image_banner_bdKawR",
+    "sub_collection_custom_afweta",
+    "sub_collection_custom_HPNfcY",
+    "custom_rotating_text_section_x3pUe4",
+    "card_discount_custom_TLNfyB",
+    "video_carousel_mUHxJA",
+    "product_carousel_with_bg_qqtiPW",
+    "custom_text_with_image_RgVerr",
+    "custom_rotating_text_section_Rra7WT",
+    "sub_collection_custom_XGJJ8b",
+    "blog_section_custom_CnMhJY"
+  ]
+}
